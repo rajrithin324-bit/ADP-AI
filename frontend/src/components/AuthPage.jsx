@@ -104,7 +104,7 @@ export default function AuthPage({ onLoginSuccess }) {
 
     const enteredOtp = otp.join('');
 
-    if (enteredOtp === generatedOtp || enteredOtp === '1234') {
+    if (enteredOtp === generatedOtp) {
       await sendGreetingEmail();
       onLoginSuccess();
     } else {
